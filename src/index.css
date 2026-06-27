@@ -1,0 +1,16 @@
+@import "tailwindcss";
+*{
+    user-select: none;
+    list-style: none;
+    text-decoration: none;
+}
+.light-background-image{
+    background-image: url("/background.png");
+    background-position: center;
+    background-size: cover;
+}
+.dark-background-image{
+    background-image: url("/darkbackground.png");
+    background-position: center;
+    background-size: cover;
+}
